@@ -1,0 +1,18 @@
+UNDANGAN PERNIKAHAN DIGITAL (HTML, CSS, JavaScript)
+
+CARA MEMBUKA
+1. Ekstrak seluruh isi ZIP.
+2. Buka index.html di browser. Video awan berdurasi 2,2 detik diputar otomatis sekali tanpa suara setelah aset selesai dimuat, lalu disembunyikan saat selesai.
+3. Geser ke bawah untuk melihat nama mempelai; geser ke atas untuk memutar animasi kembali.
+
+MENGUBAH ISI
+- Nama dan tanggal: data.js
+- Gambar pembuka dan dekorasi: assets/img/
+
+MENAYANGKAN ONLINE
+Unggah semua isi folder ke hosting statis (Netlify, GitHub Pages, atau cPanel).
+
+CATATAN
+- Tampilan HP menggunakan rasio portrait 9:16; tablet dan komputer memakai seluruh layar.
+- Gerakan dikurangi saat pengaturan perangkat menggunakan "Reduce Motion".
+- Font: Great Vibes dan Cinzel (lisensi SIL OFL).
